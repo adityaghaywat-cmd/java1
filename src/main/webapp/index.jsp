@@ -1,4 +1,4 @@
-```html
+
 <html>
 <head>
     <title>My Java Project</title>
@@ -44,4 +44,3 @@
 
 </body>
 </html>
-```
